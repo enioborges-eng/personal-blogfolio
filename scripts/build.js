@@ -42,6 +42,39 @@ function formatDate(d) {
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short' });
 }
 
+const HTML_ENTITIES = {
+  amp: '&',
+  apos: "'",
+  gt: '>',
+  lt: '<',
+  quot: '"',
+  nbsp: '\u00a0',
+  copy: '©',
+  hellip: '…',
+  ldquo: '“',
+  lsquo: '‘',
+  mdash: '—',
+  ndash: '–',
+  rdquo: '”',
+  rsquo: '’',
+  trade: '™',
+};
+
+function decodeHtmlEntities(text) {
+  return text.replace(/&(#(?:x[\da-f]{1,6}|\d{1,7})|[a-z][a-z\d]+);/gi, (entity, reference) => {
+    if (reference.startsWith('#')) {
+      const isHex = /^#x/i.test(reference);
+      const codePoint = Number.parseInt(reference.slice(isHex ? 2 : 1), isHex ? 16 : 10);
+      if (!Number.isInteger(codePoint) || codePoint < 0 || codePoint > 0x10ffff || (codePoint >= 0xd800 && codePoint <= 0xdfff)) {
+        return '\ufffd';
+      }
+      return String.fromCodePoint(codePoint);
+    }
+
+    return HTML_ENTITIES[reference.toLowerCase()] ?? entity;
+  });
+}
+
 // Parses RSS XML. Currently handles Substack format.
 // If your feed uses different element paths, add matchers below.
 function parseRSS(xml) {
@@ -62,7 +95,7 @@ function parseRSS(xml) {
     const fullContent = content.match(/<content:encoded><!\[CDATA\[([\s\S]*?)\]\]><\/content:encoded>/)?.[1] || '';
 
     const parsed = parseDate(pubDate);
-    const excerpt = description.replace(/<\/?[^>]+(>|$)/g, '').trim();
+    const excerpt = decodeHtmlEntities(description.replace(/<\/?[^>]+(>|$)/g, '').trim());
 
     const rawText = fullContent
       .replace(/<[^>]+>/g, ' ')
@@ -70,10 +103,12 @@ function parseRSS(xml) {
       .replace(/\s+/g, ' ')
       .replace(/\.(?=[A-Z])/g, '. ')
       .trim();
-    const preview = rawText.split(' ').slice(0, 60).join(' ') + (rawText.split(' ').length > 60 ? '...' : '');
+    const decodedText = decodeHtmlEntities(rawText);
+    const words = decodedText.split(' ');
+    const preview = words.slice(0, 60).join(' ') + (words.length > 60 ? '...' : '');
 
     items.push({
-      title: title.replace(/<\/?[^>]+(>|$)/g, '').trim(),
+      title: decodeHtmlEntities(title.replace(/<\/?[^>]+(>|$)/g, '').trim()),
       url: link.trim(),
       date: parsed ? formatDate(parsed) : '',
       isoDate: parsed ? parsed.toISOString() : '',

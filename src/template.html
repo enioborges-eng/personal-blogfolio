@@ -30,6 +30,7 @@
 
     --r: 4px;
     --maxw: 1080px;
+    --latest-image-width: 640px;
     --pad: clamp(24px, 6vw, 64px);
   }
 
@@ -137,8 +138,7 @@
   }
   .latest-image {
     display: block;
-    width: 100%;
-    max-width: min(360px, 100%);
+    width: min(100%, var(--latest-image-width));
     height: auto;
     border-radius: var(--r);
     margin: clamp(14px, 2vh, 20px) auto 0;

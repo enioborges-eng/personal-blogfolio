@@ -1,15 +1,20 @@
 {
   "latest": {
     "eyebrow": "Latest",
-    "date": "Nov 2026",
-    "title": "Reasoning Is Still the Hard Part",
-    "image": "https://substackcdn.com/image/fetch/$s_!i3Od!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F872b800d-98f7-4da4-a619-a732d4660ca8_1199x1312.png",
-    "excerpt": "Why computer science fundamentals still matter when AI can write the code.",
-    "preview": "Every few weeks, someone announces that learning computer science is a waste of time. AI can build the app. Aunt Amy can ship a website. Why spend years studying software engineering? Meanwhile, preliminary US data for fall 2026 show undergraduate enrollment in computer and information sciences down 12.4% year over year at four-year institutions. The figures don&#8217;t establish AI as...",
+    "date": "Dec 2026",
+    "title": "AI, RSA, and what Anthropic actually discovered",
+    "image": "https://substackcdn.com/image/fetch/$s_!TIZB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2631c3d1-fd8d-470f-a887-991a044e73a4_1672x941.png",
+    "excerpt": "No one broke RSA, now let’s get back to science.",
+    "preview": "No, AI hasn’t broken RSA-2048, the algorithm used so secure most of the internet today. But what Anthropic’s researchers discovered is quite interesting in its own right, and it deserves a little more attention than the rumors around it. What actually happened? Anthropic published 4 papers on lattice-based cryptography, the mathematical foundation of some of our leading post-quantum cryptography (PQC)...",
     "readTime": "",
-    "url": "https://enioborges.substack.com/p/reasoning-is-still-the-hard-part"
+    "url": "https://enioborges.substack.com/p/ai-rsa-and-what-anthropic-actually"
   },
   "morePosts": [
+    {
+      "title": "Reasoning Is Still the Hard Part",
+      "date": "Nov 2026",
+      "url": "https://enioborges.substack.com/p/reasoning-is-still-the-hard-part"
+    },
     {
       "title": "On parrots and vibe coding",
       "date": "Aug 2026",
@@ -24,11 +29,6 @@
       "title": "Why I Stopped Reading Business Books",
       "date": "Jul 2026",
       "url": "https://enioborges.substack.com/p/why-i-stopped-reading-business-books"
-    },
-    {
-      "title": "Test post",
-      "date": "Jun 2026",
-      "url": "https://enioborges.substack.com/p/test-post"
     }
   ]
 }
