@@ -1,5 +1,11 @@
 [
   {
+    "name": "Google and Microsoft OAuth",
+    "line": "Launched federated sign-in and provider account connections for a SaaS professional marketplace.",
+    "cssClass": "",
+    "case": "oauth-marketplace-integration"
+  },
+  {
     "name": "Urgent fixes without stopping the roadmap",
     "line": "A CI/CD redesign for complex projects and time-sensitive customer work.",
     "cssClass": "",
