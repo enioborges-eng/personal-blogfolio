@@ -16,7 +16,7 @@
     "github": "https://github.com/yourusername",
     "linkedin": "https://linkedin.com/in/yourusername",
     "substack": "https://your.substack.com",
-    "subscribeLabel": "Subscribe",
-    "subscribeUrl": "https://your.substack.com"
+    "moreWritingLabel": "See all",
+    "moreWritingUrl": "https://your.substack.com/profile/posts"
   }
 }

@@ -245,19 +245,19 @@
     flex-wrap: wrap;
     margin-top: 34px;
   }
-  .subscribe {
-    margin: 0;
+  .more-link {
+    margin: 12px 0 0;
     font-size: 0.875rem;
     color: var(--muted);
     line-height: 1.5;
   }
-  .subscribe a {
+  .more-link a {
     color: var(--accent);
     font-weight: 500;
   }
-  .subscribe a:hover { color: var(--accent-strong); }
-  .subscribe a .arr { display: inline-block; transition: transform .2s ease; }
-  .subscribe a:hover .arr { transform: translateX(3px); }
+  .more-link a:hover { color: var(--accent-strong); }
+  .more-link a .arr { display: inline-block; transition: transform .2s ease; }
+  .more-link a:hover .arr { transform: translateX(3px); }
 
   .work {
     padding-top: clamp(10px, 2vh, 20px);
@@ -325,7 +325,7 @@
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .latest-title { animation: none; }
-    .readline a.read .arr, .subscribe a .arr { transition: none; }
+    .readline a.read .arr, .more-link a .arr { transition: none; }
   }
 
   @media (max-width: 720px) {
@@ -362,7 +362,7 @@
   }
 
   @media print {
-    nav.site, .socials, .readline a.read, .subscribe { display: none; }
+    nav.site, .socials, .readline a.read { display: none; }
     a { text-decoration: underline; }
     .work-item { break-inside: avoid; }
     .latest-title { animation: none; }
@@ -410,6 +410,7 @@
           <li><a href="{{url}}" target="_blank" rel="noopener"><span class="p-title">{{title}}</span><span class="p-date">{{date}}</span></a></li>
           {{/each}}
         </ul>
+        <p class="more-link"><a href="{{about.moreWritingUrl}}" target="_blank" rel="noopener">{{about.moreWritingLabel}} <span class="arr" aria-hidden="true">→</span></a></p>
       </section>
 
       <aside class="about" id="about" aria-labelledby="about-label">
@@ -429,7 +430,6 @@
               <svg viewBox="0 0 21 24" fill="currentColor" aria-hidden="true"><path d="M20.9991 5.40625H0V8.24275H20.9991V5.40625Z"/><path d="M0 10.8125V24.0004L10.4991 18.1107L21 24.0004V10.8125H0Z"/><path d="M20.9991 0H0V2.83603H20.9991V0Z"/></svg>
             </a>
           </div>
-          <p class="subscribe"><a href="{{about.subscribeUrl}}" target="_blank" rel="noopener">{{about.subscribeLabel}} <span class="arr" aria-hidden="true">→</span></a></p>
         </div>
       </aside>
     </div>
