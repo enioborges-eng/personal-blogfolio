@@ -6,6 +6,12 @@
     "case": "oauth-marketplace-integration"
   },
   {
+    "name": "Self-service Stripe billing for SMB SaaS",
+    "line": "Built a 14-day trial and subscription funnel that opened a new self-service SMB acquisition channel.",
+    "cssClass": "",
+    "case": "stripe-smb-saas-billing"
+  },
+  {
     "name": "Urgent fixes without stopping the roadmap",
     "line": "A CI/CD redesign for complex projects and time-sensitive customer work.",
     "cssClass": "",
