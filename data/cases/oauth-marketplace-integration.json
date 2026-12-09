@@ -1,0 +1,53 @@
+{
+  "slug": "oauth-marketplace-integration",
+  "title": "Google and Microsoft OAuth for a SaaS marketplace",
+  "subtitle": "A federated sign-in and account-linking foundation that reduced login friction and enabled future provider integrations.",
+  "backLabel": "Back",
+  "backUrl": "/#work",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "I acted as the Forward Deployed Engineer (FDE), owning the initiative from discovery and technical research through provider review, implementation, and launch in Q3 2026."
+    },
+    {
+      "type": "h",
+      "text": "The challenge"
+    },
+    {
+      "type": "p",
+      "text": "Users frequently faced password-recovery friction, while the platform had no foundation for federated sign-in or connecting external provider accounts. The goal was to make account access easier and create a reusable path for future integrations such as calendar services."
+    },
+    {
+      "type": "h",
+      "text": "The implementation"
+    },
+    {
+      "type": "p",
+      "text": "I integrated Google and Microsoft identity providers for federated sign-in and provider-account authorization. The React frontend worked with AWS Cognito for managed identity, while a Go API coordinated application records in PostgreSQL. The implementation established a foundation for additional provider integrations; calendar integration was a future opportunity, not part of this launch."
+    },
+    {
+      "type": "h",
+      "text": "Architecture and trade-offs"
+    },
+    {
+      "type": "p",
+      "text": "The work surfaced a state-management challenge: identity records managed by Cognito do not always align automatically with application records in PostgreSQL. I evaluated relying on Cognito with additional AWS Lambda workarounds against putting more orchestration in the Go API, where account reconciliation could be handled alongside application data."
+    },
+    {
+      "type": "p",
+      "text": "I also mapped multi-factor authentication edge cases across the identity provider and application layers, balancing strong authentication with a lower-friction sign-in experience. Implementation details are omitted from this public case study."
+    },
+    {
+      "type": "h",
+      "text": "Outcome"
+    },
+    {
+      "type": "p",
+      "text": "In Q3 2026, Google and Microsoft federated sign-in replaced the earlier phone-based passwordless signup flow. OAuth-connected accounts are increasing, and the platform now has a reusable foundation for additional Google and Microsoft service integrations."
+    },
+    {
+      "type": "p",
+      "text": "Technology: React, AWS Cognito, Go, PostgreSQL, Google Identity Services, Microsoft identity platform (Microsoft Entra ID), OAuth 2.0, and OpenID Connect (OIDC)."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "stripe-smb-saas-billing",
+  "title": "Self-Service Stripe Billing for an SMB SaaS Platform",
+  "subtitle": "A 14-day trial and subscription funnel opened a lower-friction SMB acquisition channel alongside enterprise sales.",
+  "backLabel": "Back",
+  "backUrl": "/#work",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "I contributed to this launch as a frontend engineer on a product team, working under a senior engineer. I built the signup-carousel components, connected account-authentication flows, and integrated the Stripe SDK into the frontend. The senior engineer owned the backend and database design. The initial billing launch was in Q1 2026."
+    },
+    {
+      "type": "h",
+      "text": "The opportunity"
+    },
+    {
+      "type": "p",
+      "text": "The SaaS platform previously relied on an enterprise-only sales process, limiting entry points and extending the sales cycle. A self-service path could let individual users try the product, create an SMB acquisition channel, and give sales a way to identify promising accounts for later expansion. An enterprise partnership also provided access to thousands of potential SMB customers each year."
+    },
+    {
+      "type": "h",
+      "text": "The billing experience"
+    },
+    {
+      "type": "p",
+      "text": "I implemented the frontend for a 14-day unpaid trial and Stripe Checkout subscription signup, which transitioned customers to a recurring monthly plan. The self-service path was connected to sales follow-up so potential enterprise opportunities could be identified. The resulting funnel automated SMB onboarding and subscription signup."
+    },
+    {
+      "type": "h",
+      "text": "Signup state and partner attribution"
+    },
+    {
+      "type": "p",
+      "text": "In Q1 2026, before Google and Microsoft OAuth was available in the signup flow, I implemented phone-based passwordless signup with Twilio Verify. Avoiding duplicate application accounts required careful identity and frontend state management. Partner-referred prospects also needed a distinct path from organic visitors and existing customers, so URL parameters and cookies carried attribution through the signup carousel."
+    },
+    {
+      "type": "p",
+      "text": "In Q3 2026, Google and Microsoft OAuth replaced the phone-based passwordless signup path. The earlier Twilio Verify route is now superseded and may be deprecated as the authentication experience evolves."
+    },
+    {
+      "type": "h",
+      "text": "Measuring the funnel"
+    },
+    {
+      "type": "p",
+      "text": "Google Analytics proved complex without providing the operational visibility the team needed. We built internal monitoring with Metabase and CRM data instead. A future migration to PostHog was being considered, not yet completed."
+    },
+    {
+      "type": "h",
+      "text": "Outcome"
+    },
+    {
+      "type": "p",
+      "text": "The platform gained a self-service SMB acquisition channel and new revenue stream, while the enterprise partner gained an additional offering for its customer base. The automated funnel also gave sales a path to identify potential enterprise expansion opportunities."
+    },
+    {
+      "type": "p",
+      "text": "Technology: React, Stripe SDK, Twilio Verify, URL parameters, cookies, Metabase, and CRM integrations. Backend and database architecture were owned by the senior engineer."
+    }
+  ]
+}
