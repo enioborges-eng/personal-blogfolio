@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" role="img" aria-labelledby="title desc">
+  <title id="title">Lead Operations: From Sourcing to CRM</title>
+  <desc id="desc">A lead-generation workflow: a Social Network feeds Python services, a Redis pipeline, and email enrichment; enriched leads flow through LLM personalization, an email campaign, an inbox chatbot, and CRM updates. An operations console coordinates the workflow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0 0 12 6 0 12Z" fill="#263a57" />
+    </marker>
+    <style>
+      .title { fill: #101a33; font: 700 42px Arial, Helvetica, sans-serif; }
+      .subtitle { fill: #536176; font: 22px Arial, Helvetica, sans-serif; }
+      .section { fill: #3a4960; font: 700 19px Arial, Helvetica, sans-serif; letter-spacing: .5px; }
+      .heading { fill: #101a33; font: 700 25px Arial, Helvetica, sans-serif; }
+      .body { fill: #49586e; font: 20px Arial, Helvetica, sans-serif; }
+      .lane1 { fill: #eaf3ff; }
+      .lane2 { fill: #f1edfc; }
+      .crmwash { fill: #eaf7f0; }
+      .card { fill: #fff; stroke: #96a9c2; stroke-width: 1.5; }
+      .card-purple { fill: #fbf9ff; stroke: #aaa1c8; stroke-width: 1.5; }
+      .card-green { fill: #f2fbf5; stroke: #99baa5; stroke-width: 1.5; }
+      .console { fill: #e8edf4; }
+      .flow { fill: none; stroke: #263a57; stroke-width: 2; marker-end: url(#arrow); }
+      .control { fill: none; stroke: #3f5878; stroke-width: 2; stroke-dasharray: 5 5; marker-end: url(#arrow); }
+      .pill { fill: #eaf0f7; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="800" fill="#fff" />
+  <text class="title" x="60" y="72">Lead Operations: From Sourcing to CRM</text>
+  <text class="subtitle" x="60" y="118">Automated lead generation, enrichment, and outreach coordinated by an operations console.</text>
+
+  <rect class="pill" x="56" y="157" width="300" height="40" rx="20" />
+  <text class="section" x="80" y="184">1. SOURCE &amp; PREPARE</text>
+  <rect class="lane1" x="42" y="202" width="1516" height="160" rx="30" />
+
+  <rect class="card" x="76" y="232" width="320" height="100" rx="18" />
+  <text class="heading" x="236" y="271" text-anchor="middle">Social Network</text>
+  <text class="body" x="236" y="305" text-anchor="middle">Source leads</text>
+
+  <rect class="card" x="450" y="232" width="330" height="100" rx="18" />
+  <text class="heading" x="615" y="271" text-anchor="middle">Python Services</text>
+  <text class="body" x="615" y="305" text-anchor="middle">Extract and normalize</text>
+
+  <rect class="card" x="835" y="232" width="330" height="100" rx="18" />
+  <text class="heading" x="1000" y="271" text-anchor="middle">Redis Pipeline</text>
+  <text class="body" x="1000" y="305" text-anchor="middle">Queue and orchestrate</text>
+
+  <rect class="card" x="1220" y="232" width="300" height="100" rx="18" />
+  <text class="heading" x="1370" y="271" text-anchor="middle">Email Enrichment</text>
+  <text class="body" x="1370" y="305" text-anchor="middle">Find and validate addresses</text>
+
+  <path class="flow" d="M396 282H440" />
+  <path class="flow" d="M780 282H825" />
+  <path class="flow" d="M1165 282H1210" />
+
+  <rect class="pill" x="56" y="402" width="360" height="40" rx="20" />
+  <text class="section" x="80" y="429">2. PERSONALIZE &amp; ENGAGE</text>
+  <rect class="lane2" x="42" y="451" width="1516" height="154" rx="30" />
+  <rect class="crmwash" x="1250" y="451" width="308" height="154" rx="30" />
+
+  <rect class="card-purple" x="76" y="474" width="365" height="108" rx="18" />
+  <text class="heading" x="258" y="512" text-anchor="middle">LLM Personalization</text>
+  <text class="body" x="258" y="544" text-anchor="middle">Generate personalized</text>
+  <text class="body" x="258" y="568" text-anchor="middle">email copy</text>
+
+  <rect class="card-purple" x="490" y="474" width="365" height="108" rx="18" />
+  <text class="heading" x="672" y="512" text-anchor="middle">Email Campaign</text>
+  <text class="body" x="672" y="544" text-anchor="middle">Send personalized</text>
+  <text class="body" x="672" y="568" text-anchor="middle">messages</text>
+
+  <rect class="card-purple" x="905" y="474" width="330" height="108" rx="18" />
+  <text class="heading" x="1070" y="512" text-anchor="middle">Inbox Chatbot</text>
+  <text class="body" x="1070" y="544" text-anchor="middle">Respond to incoming</text>
+  <text class="body" x="1070" y="568" text-anchor="middle">replies</text>
+
+  <rect class="card-green" x="1280" y="474" width="240" height="108" rx="18" />
+  <text class="heading" x="1400" y="512" text-anchor="middle">CRM</text>
+  <text class="body" x="1400" y="544" text-anchor="middle">Update lead and</text>
+  <text class="body" x="1400" y="568" text-anchor="middle">activity</text>
+
+  <path class="flow" d="M1370 332V410Q1370 430 1350 430H458Q438 430 438 450V463" />
+  <path class="flow" d="M441 528H480" />
+  <path class="flow" d="M855 528H895" />
+  <path class="flow" d="M1235 528H1270" />
+
+  <rect class="console" x="40" y="665" width="1520" height="100" rx="26" />
+  <text class="heading" x="800" y="708" text-anchor="middle">Operations Console</text>
+  <text class="body" x="800" y="739" text-anchor="middle">Human-in-the-loop orchestration across the workflow</text>
+  <path class="control" d="M280 665V596" />
+  <path class="control" d="M672 665V596" />
+  <path class="control" d="M1070 665V596" />
+</svg>
