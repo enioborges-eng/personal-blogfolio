@@ -21,5 +21,11 @@
     "name": "Internal operations platform",
     "line": "Built 0\u21921 in five weeks to carry CRM, ERP, and core product systems; cut operational cost ~40%.",
     "cssClass": ""
+  },
+  {
+    "name": "AI-powered lead generation and outreach",
+    "line": "Connected lead sourcing, enrichment, personalized outreach, and inbox follow-up—returning about eight hours of operations time per lead generator.",
+    "cssClass": "",
+    "case": "ai-lead-operations-pipeline"
   }
 ]

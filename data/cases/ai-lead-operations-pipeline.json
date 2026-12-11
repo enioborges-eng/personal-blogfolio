@@ -1,0 +1,54 @@
+{
+  "slug": "ai-lead-operations-pipeline",
+  "title": "AI-powered lead generation and outreach",
+  "subtitle": "An integrated lead-operations pipeline that gave each lead generator about eight hours back while shortening response times.",
+  "backLabel": "Back",
+  "backUrl": "/#work",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "I led this project as a Forward Deployed Engineer, designing and building a coordinated set of microservices for an anonymized B2B SaaS platform. The lead-generation workflow focused on retail-industry prospects."
+    },
+    {
+      "type": "h",
+      "text": "The challenge"
+    },
+    {
+      "type": "p",
+      "text": "Lead generators were spending about 10 hours sourcing leads and managing outreach campaigns. Email follow-up also depended on someone monitoring the inbox, so a first response to an interested lead could take around six hours. The goal was to return time to operations—not simply to make the workflow look more efficient."
+    },
+    {
+      "type": "h",
+      "text": "The pipeline"
+    },
+    {
+      "type": "image",
+      "src": "/images/ai-lead-operations-pipeline.svg",
+      "alt": "Anonymized architecture diagram of a lead sourcing, enrichment, personalized outreach, inbox response, and CRM pipeline"
+    },
+    {
+      "type": "p",
+      "text": "I used Claude Skills to orchestrate agent workflows across the pipeline. Python microservices extracted and normalized lead data from a Social Network, enriched and validated email addresses, coordinated campaign work through a Redis pipeline, and synchronized records with the CRM. A React operations interface gave the team a place to orchestrate the workflow."
+    },
+    {
+      "type": "p",
+      "text": "After enrichment, LLM calls personalized outbound email copy for each campaign. An inbox chatbot handled incoming replies and wrote the resulting activity and lead updates back to the CRM, closing the loop between sourcing and follow-up."
+    },
+    {
+      "type": "h",
+      "text": "Outcome"
+    },
+    {
+      "type": "p",
+      "text": "Sourcing and campaign-management effort fell from about 10 hours to about two hours per lead generator—roughly eight hours returned to operations. The pipeline achieved a 95% enrichment rate. The time from deciding to launch a new campaign to sending its first email dropped from about four hours to one hour."
+    },
+    {
+      "type": "p",
+      "text": "For inbound replies, the time from an email arriving to the chatbot responding fell from about six hours to around two minutes."
+    },
+    {
+      "type": "p",
+      "text": "Technology: Claude Skills, Python microservices, Redis, React, CRM integrations, and LLM APIs. Client and platform identifiers are omitted."
+    }
+  ]
+}
